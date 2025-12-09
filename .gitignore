@@ -1,0 +1,14 @@
+# Veri dosyalarını yoksay (Çok büyükler!)
+*.csv
+data/
+*.zip
+
+# Gereksiz sistem dosyalarını yoksay
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Sanal ortam dosyalarını yoksay
+env/
+venv/
