@@ -12,3 +12,6 @@ __pycache__/
 # Sanal ortam dosyalarını yoksay
 env/
 venv/
+
+# Proje dışı sanal ortam klasörü
+Data_Science/
